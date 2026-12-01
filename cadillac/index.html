@@ -27,21 +27,6 @@ header.top nav a:hover{color:var(--ink)}
 .hero p{margin:0;font-size:17px;line-height:1.6;color:var(--soft);max-width:420px}
 .btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:26px;background:var(--ink);color:#fff;border:0;font-weight:600;font-size:14px;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-/* tour */
-.tour{display:grid;grid-template-columns:1fr 410px;gap:72px;align-items:center;padding:56px 0 88px;border-top:1px solid var(--edge)}
-.step-count{display:flex;gap:6px;margin-top:22px}
-.step-count button{flex:1;height:44px;padding:0;border:0;background:none;display:flex;align-items:center}
-.step-count button span{display:block;width:100%;height:3px;border-radius:2px;background:var(--edge)}
-.step-count button.done span{background:var(--ink)}
-.step-count button.cur span{background:var(--rose)}
-.step-num{margin-top:28px;font-size:13px;color:var(--mute)}
-.step h2{margin:8px 0 0;font-size:56px;line-height:1}
-.step .what{margin:18px 0 0;font-size:17px;line-height:1.6;color:var(--soft);max-width:520px}
-.promo{margin-top:28px;display:flex;gap:16px;align-items:flex-start;padding:20px 22px;border-radius:16px;background:var(--paper);border:1px solid var(--edge);max-width:520px}
-.promo .tag{flex:none;font-size:10px;letter-spacing:.2em;font-weight:600;padding:5px 10px;border-radius:12px;background:var(--blush);color:#8A4558}
-.promo p{margin:0;font-size:15px;line-height:1.5}
-.why{margin-top:16px;font-size:13px;color:var(--mute);max-width:520px;line-height:1.55}
-.controls{margin-top:34px;display:flex;gap:10px}
 /* phone */
 .phone{width:390px;height:812px;border-radius:52px;background:var(--bg);overflow:hidden;box-shadow:0 0 0 10px var(--ink),0 40px 90px rgba(30,27,29,.22);position:relative;justify-self:end}
 .screen{position:absolute;inset:0;display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:none}
@@ -65,85 +50,94 @@ header.top nav a:hover{color:var(--ink)}
 .tabs button{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:58px;padding-top:6px;border:0;background:none;font-size:10.5px;color:#75706B}
 .tabs button.on{color:var(--ink);font-weight:600}
 svg{flex:none}
-/* offers */
-.offers{padding:88px 0;border-top:1px solid var(--edge)}
-.offers h2{margin:14px 0 0;font-size:56px;line-height:1}
-.cols{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.col{background:var(--paper);border:1px solid var(--edge);border-radius:20px;padding:28px}
-.col h3{margin:0;font-size:30px}
-.col .intro{margin:8px 0 0;font-size:14px;color:var(--soft);line-height:1.5}
-.item{padding:16px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:84px 1fr;gap:14px}
-.item:first-of-type{margin-top:20px}
-.item .when{font-size:11px;letter-spacing:.14em;font-weight:600;color:var(--rose);text-transform:uppercase;padding-top:2px}
-.item b{display:block;font-size:15px;font-weight:600}
-.item span{display:block;margin-top:3px;font-size:13px;color:var(--soft);line-height:1.45}
+
+.sec{padding:80px 0;border-top:1px solid var(--edge)}
+.sec h2{margin:12px 0 0;font-size:52px;line-height:1}
+.sec .lead{margin:12px 0 0;font-size:16px;color:var(--soft);max-width:560px;line-height:1.55}
+.glance{display:grid;grid-template-columns:1fr 410px;gap:56px;align-items:start;margin-top:40px}
+.bubbles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bub{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;padding:20px 22px;border-radius:26px;background:var(--paper);border:1px solid var(--edge);transition:border-color .15s,box-shadow .15s}
+.bub:hover{border-color:#BDB3AE}
+.bub.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.bub .n{width:28px;height:28px;border-radius:14px;background:var(--line);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.bub.on .n{background:var(--ink);color:#fff}
+.bub b{font-size:17px;font-weight:600}
+.bub .l{font-size:14px;color:var(--soft);line-height:1.45}
+.bub .p{margin-top:2px;font-size:12px;font-weight:600;color:#8A4558;background:var(--blush);padding:6px 12px;border-radius:14px;line-height:1.35}
+.hint{margin-top:16px;font-size:13px;color:var(--mute)}
+.stick{position:sticky;top:28px}
+.trio{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.big{padding:30px;border-radius:30px;background:var(--paper);border:1px solid var(--edge);display:flex;flex-direction:column;gap:10px}
+.big .yr{width:84px;height:84px;border-radius:42px;background:var(--blush);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.big .yr small{font-size:10px;letter-spacing:.18em;font-weight:600;color:#8A4558}
+.big .yr span{font-family:'Cormorant Garamond',serif;font-size:34px}
+.big h3{margin:8px 0 0;font-size:30px;line-height:1.05}
+.big p{margin:0;font-size:14px;color:var(--soft);line-height:1.5}
+.big.dark{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.big.dark p{color:#D6D1CC}.big.dark .yr{background:#3A3739}.big.dark .yr small{color:#E3C3CA}
+.items{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.items span{font-size:13px;padding:8px 13px;border-radius:16px;background:var(--bg);border:1px solid var(--edge)}
+.partners{margin-top:40px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.pb{padding:24px 20px;border-radius:26px;background:var(--paper);border:1px solid var(--edge);display:flex;flex-direction:column;gap:6px;min-height:170px}
+.pb .who{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.pb .offer{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.05;margin-top:auto}
+.pb p{margin:0;font-size:13px;color:var(--soft);line-height:1.4}
+.pb.star{background:var(--ink);color:var(--bg);border-color:var(--ink)}.pb.star .who{color:#E3C3CA}.pb.star p{color:#D6D1CC}
 .note{margin-top:28px;font-size:12px;color:var(--mute)}
 footer{padding:28px 0 48px;border-top:1px solid var(--edge);display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;color:var(--mute)}
-@media (max-width:980px){
- .hero{grid-template-columns:1fr}.hero h1{font-size:60px}
- .tour{grid-template-columns:1fr;gap:40px}.phone{justify-self:center}
- .cols{grid-template-columns:1fr}header.top nav{display:none}.step h2{font-size:44px}
-}
+@media (max-width:1060px){.partners{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){.hero{grid-template-columns:1fr}.hero h1{font-size:60px}.glance{grid-template-columns:1fr}.stick{position:static}.phone{justify-self:center}.trio{grid-template-columns:1fr}header.top nav{display:none}.sec h2{font-size:42px}}
+@media (max-width:560px){.bubbles{grid-template-columns:1fr}.partners{grid-template-columns:1fr}}
 @media (max-width:440px){.wrap{padding:0 18px}.phone{width:100%;height:760px;border-radius:36px;box-shadow:0 0 0 6px var(--ink)}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="top"><span class="k">Cadillac · Self-Made</span><nav><a href="#tour">App tour</a><a href="#offers">Features &amp; promos</a></nav></header>
+<header class="top"><span class="k">Cadillac · Self-Made</span><nav><a href="#app">The app</a><a href="#rewards">Rewards</a><a href="#packages">Packages</a><a href="#partners">Partners</a></nav></header>
 
 <section class="hero">
-  <div>
-    <div class="k" style="color:var(--rose)">App prototype</div>
-    <h1 class="serif">Made for the <em>Self-Made</em></h1>
-  </div>
-  <div>
-    <p>A Cadillac app for women who built it themselves. It shapes her car, rewards her loyalty over ten years, and connects her to partners and other women.</p>
-    <div style="margin-top:26px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#tour">Take the tour</a><a class="btn ghost" href="#offers">See every promo</a></div>
+  <div><div class="k" style="color:var(--rose)">The Self-Made House · App</div><h1 class="serif">Made for the <em>Self-Made</em></h1></div>
+  <div><p>The pop-up gets her in the door. The app keeps her: her car, her rewards, her partners and her people, in one place.</p></div>
+</section>
+
+<section class="sec" id="app">
+  <div class="k" style="color:var(--rose)">The app at a glance</div>
+  <h2 class="serif">Eight features, <em>one look</em></h2>
+  <div class="glance">
+    <div><div class="bubbles" id="bubbles"></div><p class="hint">Tap any bubble to see that screen on the phone.</p></div>
+    <div class="stick"><main class="phone" id="phone" aria-label="App screen" aria-live="polite"></main></div>
   </div>
 </section>
 
-<section class="tour" id="tour">
-  <div class="step" aria-live="polite">
-    <div class="k">The app, step by step</div>
-    <div class="step-count" id="dots"></div>
-    <div class="step-num" id="num"></div>
-    <h2 class="serif" id="name"></h2>
-    <p class="what" id="what"></p>
-    <div class="promo"><span class="tag" id="ptag">PROMO</span><p id="promo"></p></div>
-    <p class="why" id="why"></p>
-    <div class="controls"><button class="btn ghost" id="prev">Back</button><button class="btn" id="next">Next feature</button></div>
+<section class="sec" id="rewards">
+  <div class="k" style="color:var(--rose)">Loyalty rewards</div>
+  <h2 class="serif">The longer she stays, <em>the more she gets</em></h2>
+  <div class="trio">
+    <div class="big"><div class="yr"><small>YEAR</small><span>1</span></div><h3 class="serif">You Deserve It</h3><p>A life-stage gift in her trunk on delivery day, plus free valet service all year and Life360 built in.</p></div>
+    <div class="big"><div class="yr"><small>YEAR</small><span>5</span></div><h3 class="serif">Custom seats</h3><p>Leather, stitching and a monogram she picks, fitted at the pop-up.</p></div>
+    <div class="big dark"><div class="yr"><small>YEAR</small><span>10</span></div><h3 class="serif">A color named after her</h3><p>A one-of-one paint color through Curated by Cadillac, hand-finished in Warren, Michigan.</p></div>
   </div>
-  <main class="phone" id="app" aria-label="App screen"></main>
 </section>
 
-<section class="offers" id="offers">
-  <div class="k" style="color:var(--rose)">Features &amp; promos</div>
-  <h2 class="serif">Everything she <em>gets</em></h2>
-  <div class="cols">
-    <div class="col">
-      <h3 class="serif">Loyalty milestones</h3>
-      <p class="intro">Rewards that grow the longer she owns a Cadillac.</p>
-      <div class="item"><div class="when">Year 1</div><div><b>You Deserve It package</b><span>A life-stage gift waiting in the trunk on delivery day.</span></div></div>
-      <div class="item"><div class="when">Year 1</div><div><b>Valet service, all year</b><span>We pick the car up for service and bring it back detailed.</span></div></div>
-      <div class="item"><div class="when">Year 5</div><div><b>Custom seats</b><span>Leather, stitching and monogram she picks, fitted at the pop-up.</span></div></div>
-      <div class="item"><div class="when">Year 10</div><div><b>Her own paint color</b><span>A one-of-one color named after her, through Curated by Cadillac.</span></div></div>
-    </div>
-    <div class="col">
-      <h3 class="serif">Life-stage packages</h3>
-      <p class="intro">Her Year 1 gift. She picks the one that fits her life now.</p>
-      <div class="item"><div class="when">Baby</div><div><b>For new moms</b><span>Car seat installed for her, stroller organizer, stocked diaper caddy.</span></div></div>
-      <div class="item"><div class="when">Family</div><div><b>For game days</b><span>Soccer ball and pop-up goal, road-trip games, tablet holders.</span></div></div>
-      <div class="item"><div class="when">Comfort</div><div><b>For her, finally</b><span>Heated throw, lumbar pillow, cashmere travel set.</span></div></div>
-    </div>
-    <div class="col">
-      <h3 class="serif">Partner promos</h3>
-      <p class="intro">Built into the car, unlocked in the app.</p>
-      <div class="item"><div class="when">Life360</div><div><b>Free with the car</b><span>Family locations on the car’s screen, not her phone.</span></div></div>
-      <div class="item"><div class="when">Chief</div><div><b>Guest pass</b><span>An invite to a Chief event, the network for women leaders.</span></div></div>
-      <div class="item"><div class="when">Rent the Runway</div><div><b>First box on us</b><span>Delivered straight to her trunk.</span></div></div>
-      <div class="item"><div class="when">theSkimm</div><div><b>Morning briefing</b><span>Read aloud on her drive.</span></div></div>
-      <div class="item"><div class="when">Dashboard</div><div><b>Order ahead</b><span>Coffee or lunch ordered from the car, ready when she pulls up.</span></div></div>
-    </div>
+<section class="sec" id="packages">
+  <div class="k" style="color:var(--rose)">The Year 1 gift</div>
+  <h2 class="serif">Three packages, <em>one for every stage</em></h2>
+  <div class="trio">
+    <div class="big"><h3 class="serif" style="margin:0">Baby</h3><p>For new moms.</p><div class="items"><span>Car seat, installed</span><span>Stroller organizer</span><span>Diaper caddy</span><span>Window shades</span></div></div>
+    <div class="big"><h3 class="serif" style="margin:0">Family</h3><p>For game days and road trips.</p><div class="items"><span>Soccer ball + goal</span><span>Road-trip games</span><span>Tablet holders</span><span>Snack bins</span></div></div>
+    <div class="big"><h3 class="serif" style="margin:0">Comfort</h3><p>For her, finally.</p><div class="items"><span>Heated throw</span><span>Lumbar pillow</span><span>Cashmere travel set</span><span>Insulated tumbler</span></div></div>
+  </div>
+</section>
+
+<section class="sec" id="partners">
+  <div class="k" style="color:var(--rose)">Partnerships</div>
+  <h2 class="serif">Built into <em>the car</em></h2>
+  <div class="partners">
+    <div class="pb star"><div class="who">Life360</div><p>Family locations on the car’s screen.</p><div class="offer">Free with the car</div></div>
+    <div class="pb"><div class="who">Chief</div><p>The network for women leaders.</p><div class="offer">Event guest pass</div></div>
+    <div class="pb"><div class="who">Rent the Runway</div><p>Pieces delivered to her trunk.</p><div class="offer">First box free</div></div>
+    <div class="pb"><div class="who">theSkimm</div><p>Her morning briefing on the drive.</p><div class="offer">Read aloud in the car</div></div>
+    <div class="pb"><div class="who">Order ahead</div><p>Coffee or lunch from the dashboard.</p><div class="offer">Ready when she arrives</div></div>
   </div>
   <p class="note">All partnerships and offers are proposed concepts for the campaign, not existing Cadillac programs.</p>
 </section>
@@ -162,14 +156,14 @@ const I={
  car:'<path d="M12 3l8 3v6c0 4.5-3.5 8-8 9-4.5-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>'
 };
 const STEPS=[
- {id:'welcome',name:'Her story first',what:'The app opens with one question: what did it take to get here? Her answer shapes the car, the perks and the people she meets.',tag:'FEATURE',promo:'Personalized onboarding. One line, no forms.',why:'Ties straight to the campaign line “For Everything It Took.”'},
- {id:'build',name:'Build her Cadillac',what:'She picks paint, interior and a headrest monogram, and sees the car change as she taps.',tag:'PROMO',promo:'Free monogram on every new build.',why:'Personalization pillar from the pop-up, now in her pocket.'},
- {id:'status',name:'Loyalty milestones',what:'Her status grows with ownership. Each milestone unlocks a bigger reward.',tag:'PROMO',promo:'Year 1: You Deserve It package. Year 5: custom seats. Year 10: a paint color named after her.',why:'Gives her a reason to stay with Cadillac for ten years, not one lease.'},
- {id:'packages',name:'You Deserve It package',what:'Her Year 1 gift. She chooses Baby, Family or Comfort, and it’s waiting in the trunk on delivery day.',tag:'PROMO',promo:'Free with every new Cadillac.',why:'Meets her where she is in life, from new mom to empty nest.'},
- {id:'premium',name:'Partners, built in',what:'Partner services live inside the car, not in another app.',tag:'PROMO',promo:'Life360 free while she owns the car. Add Chief, Rent the Runway, theSkimm and order-ahead in one tap.',why:'Partners lend credibility with women who already use them.'},
- {id:'perks',name:'Perks wallet',what:'Every offer she’s earned lives in one wallet. She taps to redeem and shows the code.',tag:'FEATURE',promo:'All promos in one place, with redeem codes.',why:'Makes the rewards feel real and easy to use.'},
- {id:'circle',name:'Her circle',what:'Events at the pop-up and women nearby who picked the same milestone.',tag:'PROMO',promo:'Priority RSVP to pop-up events, including mother–daughter test drives.',why:'Community pillar. Connects Campaign #1 and #2.'},
- {id:'car',name:'My Cadillac',what:'Charge, service and software updates, explained in plain words.',tag:'PROMO',promo:'Valet service pickup free for the first year.',why:'Answers the LYRIQ recall head-on: she hears about fixes here first.'}
+ {id:'welcome',name:'Her story',line:'One question shapes everything: what did it take to get here?',promo:'Personal from the first tap'},
+ {id:'build',name:'Build her car',line:'Paint, leather and a monogram, live on screen.',promo:'Free monogram'},
+ {id:'status',name:'Rewards',line:'Status that grows over ten years of ownership.',promo:'Year 1 gift · Year 5 seats · Year 10 color'},
+ {id:'packages',name:'Year 1 gift',line:'Baby, Family or Comfort, waiting in her trunk.',promo:'Free with every new Cadillac'},
+ {id:'premium',name:'Partners',line:'Partner services built into the car.',promo:'Life360 free'},
+ {id:'perks',name:'Perks wallet',line:'Every perk she’s earned, in one place.',promo:'Tap to redeem'},
+ {id:'circle',name:'Her circle',line:'Events at the pop-up and women near her.',promo:'Priority RSVP'},
+ {id:'car',name:'My Cadillac',line:'Service and software updates in plain words.',promo:'Free valet, year 1'}
 ];
 const S={i:0,chip:0,paint:0,interior:0,tier:0,pkg:0,prem:{0:true},perk:0,used:{},going:{1:true},open:false,booked:false};
 const paints=[['Rosé Pearl','#E2AEB4'],['Selene Luxe Frost','#ECE7E9'],['Champagne Silk','#E3CDB0'],['Tigerlilly','#C2683F']];
@@ -242,17 +236,12 @@ car(){return head('My <em>LYRIQ</em>','Rosé Pearl')+`<div class="pad" style="pa
  ${S.open?'<p style="margin:0;font-size:12px;line-height:1.5;color:var(--soft)">Some 2023–24 LYRIQ displays could go blank. We updated the software for free.</p>':''}</div>
  <div class="row" style="margin-top:6px"><div><div style="font-size:15px;font-weight:500">Tire rotation</div><div style="font-size:12px;color:var(--mute);margin-top:2px">${S.booked?'Valet pickup Thu, 9 AM':'Valet pickup included'}</div></div><button class="pill ${S.booked?'on':''}" data-toggle="booked">${S.booked?'Booked':'Book'}</button></div></div>`+tabs('car');}
 };
-const $=id=>document.getElementById(id),app=$('app');
-function render(){const st=STEPS[S.i];
- app.innerHTML='<div class="screen">'+R[st.id]()+'</div>';
- $('num').textContent=`Feature ${S.i+1} of ${STEPS.length}`;$('name').textContent=st.name;$('what').textContent=st.what;
- $('ptag').textContent=st.tag;$('promo').textContent=st.promo;$('why').textContent='Why it matters: '+st.why;
- $('dots').innerHTML=STEPS.map((s,i)=>`<button data-step="${i}" aria-label="Feature ${i+1}: ${s.name}" class="${i<S.i?'done':i===S.i?'cur':''}"><span></span></button>`).join('');
- $('prev').disabled=S.i===0;$('prev').style.opacity=S.i===0?.35:1;$('next').textContent=S.i===STEPS.length-1?'Start over':'Next feature';}
+
+const $=id=>document.getElementById(id),app=$('phone');
+function render(){app.innerHTML='<div class="screen">'+R[STEPS[S.i].id]()+'</div>';
+ $('bubbles').innerHTML=STEPS.map((s,i)=>`<button class="bub ${i===S.i?'on':''}" data-step="${i}" aria-pressed="${i===S.i}"><span class="n">${i+1}</span><b>${s.name}</b><span class="l">${s.line}</span><span class="p">${s.promo}</span></button>`).join('');}
 function go(i){S.i=i;render();app.querySelector('.screen').scrollTop=0;}
-$('prev').onclick=()=>S.i>0&&go(S.i-1);
-$('next').onclick=()=>go(S.i===STEPS.length-1?0:S.i+1);
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.id==='prev'||b.id==='next')return;const d=b.dataset;
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.step!==undefined){go(+d.step);return;}
  if(d.set){const[k,v]=d.set.split(':');S[k]=+v;}
  if(d.toggle){S[d.toggle]=!S[d.toggle];}
